@@ -51,8 +51,8 @@ Next Research; Publisher: Elsevier**)](https://www.sciencedirect.com/science/art
 - [Voice-Driven Teleoperation of Wheelchair-Mounted Robotic Arms Using MFCC and a Quantized Lightweight CNN (**IEEE RAAICON 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11502251)
 - [Hierarchical Vision-Controlled Quadruped Robot for Autonomous Human Detection and Localization in Disaster Response (**IEEE ICCIT 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11491754) 
 - [Remote Teleoperation of an Anthropomorphic Robotic Hand with Cloud-Enabled Wearable Sensing and Lightweight MLP (**IEEE BECITHCON 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11504205)
-- [A Debounced Facial Expression State Machine for Real-Time Wheelchair-Mounted Robotic Arm Teleoperation (**IEEE ICCIT 2026**)](https://drive.google.com/file/d/141B8-6VRtzzx75tdw_uypK8dASniIdkx/view)
-- [Cross-Regime Generalization of Deep Reinforcement Learning for Irrigation Scheduling: Algorithm Comparison and Trade-offs Against Rule-Derived Observed Practice (**IEEE ICCIT 2026**)](https://drive.google.com/file/d/1G0qcsgaSinOmM55IKy5KT4EmYQJdrdKn/view)
+- [A Debounced Facial Expression State Machine for Real-Time Wheelchair-Mounted Robotic Arm Teleoperation (**Submitted to IEEE ICCIT 2026**)](https://drive.google.com/file/d/141B8-6VRtzzx75tdw_uypK8dASniIdkx/view)
+- [Cross-Regime Generalization of Deep Reinforcement Learning for Irrigation Scheduling: Algorithm Comparison and Trade-offs Against Rule-Derived Observed Practice (**Submitted to IEEE ICCIT 2026**)](https://drive.google.com/file/d/1G0qcsgaSinOmM55IKy5KT4EmYQJdrdKn/view)
 
 ## Leadership Roles
 **Lead, Software & Autonomous Sub-Team, Team Ogrodoot -অগ্রদূত (_September 2024 - July 2025_)**
