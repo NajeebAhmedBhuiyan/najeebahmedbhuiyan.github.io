@@ -12,7 +12,7 @@ I also served as the [Software & Autonomous Sub-Team Lead](https://www.facebook.
 Apart from all these, I love literature, world cinema, songs, and cats.
 
 ## Stay Connected:  
-[CV](https://drive.google.com/file/d/1oacVDn4JcgGg3haZlyMK87rL2gX4Rv04/view?usp=sharing) | [LinkedIn](https://www.linkedin.com/in/najeeb-ahmed-bhuiyan-456048221/) | [Google Scholar](https://scholar.google.com/citations?user=1iClFREAAAAJ&hl=en&oi=ao) | [GitHub](https://github.com/NajeebAhmedBhuiyan) | [Kaggle](https://www.kaggle.com/najeebahmadbhuiyan) | [Blog](http://quareeb.blogspot.com/) 
+Mail: najeeb.cse@diu.edu.bd or najeebahmedbhuiyan@gmail.com | [LinkedIn](https://www.linkedin.com/in/najeeb-ahmed-bhuiyan-456048221/) | [Google Scholar](https://scholar.google.com/citations?user=1iClFREAAAAJ&hl=en&oi=ao) | [GitHub](https://github.com/NajeebAhmedBhuiyan) | [Kaggle](https://www.kaggle.com/najeebahmadbhuiyan) | [Blog](http://quareeb.blogspot.com/) 
 
 ## Technical Skills:
 - **Programming Languages:** Python, C/C++.
@@ -38,11 +38,9 @@ Apart from all these, I love literature, world cinema, songs, and cats.
 - Working on the funded project, "Data Intensive Urban Ecosystem, Infrastructure and Environment Management in Bangladesh: ML integrated Drone Applications"
 - Areas of work: Drone-based imaging, ML/DL, Computer Vision
 
-**Internship Trainee @ [PRAN-RFL Group](https://en.wikipedia.org/wiki/PRAN-RFL_Group) (_March 2023 - April 2023_)**
-- Completed a four-week industrial training program at RFL Electronics Ltd. (Vision Electronics).
-- Learned about cutting-edge machinery and technologies used in the production of electronic items such as televisions, refrigerators, air conditioners, and phones.
-- Observed the rapid evolution of underlying technologies in electronic product manufacturing.
-- Gained valuable insights into industrial work procedures and job approaches.
+**Undergraduate Research Assistant @ [Robotics & Automation Lab, RUET](https://www.mte.ruet.ac.bd/) (_Feb 2022 - July 2025_)**
+- Researched, designed, and simulated complex robotic systems (including manipulators, quadrupeds, and bipedal rehabilitation robots) using ROS2 for motion planning, control, perception, and sensor integration.
+- Implemented AI and computer vision algorithms for autonomous perception, human detection, and robot navigation.
 
 
 ## Papers
@@ -53,7 +51,8 @@ Next Research; Publisher: Elsevier**)](https://www.sciencedirect.com/science/art
 - [Voice-Driven Teleoperation of Wheelchair-Mounted Robotic Arms Using MFCC and a Quantized Lightweight CNN (**IEEE RAAICON 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11502251)
 - [Hierarchical Vision-Controlled Quadruped Robot for Autonomous Human Detection and Localization in Disaster Response (**IEEE ICCIT 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11491754) 
 - [Remote Teleoperation of an Anthropomorphic Robotic Hand with Cloud-Enabled Wearable Sensing and Lightweight MLP (**IEEE BECITHCON 2025; Publisher: IEEE**)](https://ieeexplore.ieee.org/document/11504205)
-
+- [A Debounced Facial Expression State Machine for Real-Time Wheelchair-Mounted Robotic Arm Teleoperation (**IEEE ICCIT 2026**)](https://drive.google.com/file/d/141B8-6VRtzzx75tdw_uypK8dASniIdkx/view)
+- [Cross-Regime Generalization of Deep Reinforcement Learning for Irrigation Scheduling: Algorithm Comparison and Trade-offs Against Rule-Derived Observed Practice (**IEEE ICCIT 2026**)](https://drive.google.com/file/d/1G0qcsgaSinOmM55IKy5KT4EmYQJdrdKn/view)
 
 ## Leadership Roles
 **Lead, Software & Autonomous Sub-Team, Team Ogrodoot -অগ্রদূত (_September 2024 - July 2025_)**
