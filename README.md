@@ -8,7 +8,7 @@ At RUET, I led the Software and Autonomous Sub-Team of [Team Ogrodoot](https://w
 Apart from all these, I love literature, world cinema, songs, and cats.
 
 ## Stay Connected:  
-Mail: najeeb.cse@diu.edu.bd or najeebahmedbhuiyan@gmail.com | [LinkedIn](https://www.linkedin.com/in/najeeb-ahmed-bhuiyan-456048221/) | [Google Scholar](https://scholar.google.com/citations?user=1iClFREAAAAJ&hl=en&oi=ao) | [GitHub](https://github.com/NajeebAhmedBhuiyan) | [Kaggle](https://www.kaggle.com/najeebahmadbhuiyan) | [Blog](http://quareeb.blogspot.com/) 
+Mail: *najeeb.cse@diu.edu.bd* or *najeebahmedbhuiyan@gmail.com* | [LinkedIn](https://www.linkedin.com/in/najeeb-ahmed-bhuiyan-456048221/) | [Google Scholar](https://scholar.google.com/citations?user=1iClFREAAAAJ&hl=en&oi=ao) | [GitHub](https://github.com/NajeebAhmedBhuiyan) | [Kaggle](https://www.kaggle.com/najeebahmadbhuiyan) | [Blog](http://quareeb.blogspot.com/) 
 
 ## Technical Skills:
 - **Programming Languages:** Python, C/C++.
