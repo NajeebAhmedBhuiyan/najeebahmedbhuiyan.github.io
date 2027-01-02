@@ -1,4 +1,4 @@
-# CS Lecturer & Robotics Researcher | Human-Centered Robotics 
+# Lecturer at Daffodil International University | Human-Centered Robotics Researcher 
 I am a robotics researcher and a [Lecturer](https://faculty.daffodilvarsity.edu.bd/profile/cse/najeeb.html) in the Department of [Computer Science and Engineering](https://daffodilvarsity.edu.bd/department/cse) at [Daffodil International University](https://daffodilvarsity.edu.bd/). I work on assistive and rehabilitation robotics, building low-latency human-robot interfaces with TinyML and ROS2, including gesture and voice teleoperation. I have also worked on vision-based autonomy for rovers and quadrupeds.
 
 My undergraduate thesis at RUET (B.Sc. in Mechatronics Engineering) developed a bimanual gesture interface for a mobile manipulator. It led to a [preprint](https://arxiv.org/abs/2509.19521) co-authored with [Professor Rahul Mangharam](https://www.seas.upenn.edu/~rahulm/) of the University of Pennsylvania, and the work was highlighted in [ROS News of the Week](https://www.linkedin.com/posts/najeeb-ahmed-bhuiyan-456048221_ros2-robotics-gesturecontrol-activity-7316816763814395904-A5pv).
